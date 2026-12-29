@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Jesus Journey — One day at a time</title>
+  <meta name="description" content="Walk in His footsteps, one day at a time. A daily journey through the life of Jesus — the places, the people, the sounds and the Scriptures.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F5EFE2">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Jesus Journey">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Jesus Journey">
+  <meta property="og:description" content="Walk in His footsteps, one day at a time. A daily journey through the life of Jesus.">
+  <meta property="og:image" content="img/d1-hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <link rel="preload" href="fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+
+  <div id="app">
+    <nav id="tabbar" aria-label="Primary"></nav>
+    <div id="view" tabindex="-1"></div>
+    <div id="player" hidden aria-live="off"></div>
+    <div id="sheet-root"></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <noscript>
+    <div style="padding:40px;font-family:system-ui;text-align:center">
+      <h1>The Jesus Journey</h1>
+      <p>Please enable JavaScript to walk through the journey.</p>
+    </div>
+  </noscript>
+
+  <script src="data/days.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
