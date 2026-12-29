@@ -1216,14 +1216,27 @@
 
   function playVideo(card) {
     const src = card.dataset.src;
-    if (!src) return;
+    if (!src || card.querySelector('iframe') || card.classList.contains('loading')) return;
+    if (navigator.onLine === false) {
+      toast('Videos need a connection — the readings, audio and photos work offline');
+      return;
+    }
     const iframe = document.createElement('iframe');
     iframe.src = src + '?autoplay=true&loop=false&muted=false&preload=true&responsive=true';
     iframe.setAttribute('allow', 'accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen');
     iframe.setAttribute('allowfullscreen', 'true');
     iframe.setAttribute('title', 'Journey video');
+    card.classList.add('loading');
+    const fail = () => {
+      clearTimeout(timer);
+      card.classList.remove('loading');
+      iframe.remove();
+      toast("The video couldn't load — check your connection and tap to try again");
+    };
+    const timer = setTimeout(fail, 10000);
+    iframe.addEventListener('load', () => { clearTimeout(timer); card.classList.remove('loading'); });
+    iframe.addEventListener('error', fail);
     card.append(iframe);
-    card.removeAttribute('data-action');
   }
 
   /* ---------- PWA ---------- */

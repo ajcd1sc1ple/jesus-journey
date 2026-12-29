@@ -1,5 +1,5 @@
 /* The Jesus Journey — service worker */
-const VERSION = 'jj-v1.0.0';
+const VERSION = 'jj-v1.1.0';
 const PRECACHE = [
   "./",
   "index.html",
