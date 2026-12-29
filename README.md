@@ -2,6 +2,8 @@
 
 A mobile-first, installable, offline-ready web app that walks through the life of Jesus **one day at a time**.
 
+**Live:** https://jesus-journey.vercel.app · **Code:** https://github.com/ajcd1sc1ple/jesus-journey
+
 Built as a modern re-imagining of the Jesus Journey pages at [mash160k.com/jesus-journey](https://www.mash160k.com/jesus-journey) (M.A.S.H. — Motivated Army Seeking Heaven).
 
 ---
